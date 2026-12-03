@@ -4,24 +4,24 @@
 
 <h1 align="center">Server Address Privacy</h1>
 
-<p align="center">A Fabric client mod that hides the server address in the Edit Server screen behind an eye toggle.</p>
+<p align="center">A Fabric client mod that hides the server address in the Edit Server and Direct Connect screens behind an eye toggle.</p>
 
 <p align="center"><a href="README_RU.md">Русская версия</a></p>
 
 ## Why
 
-Minecraft shows a server's address in plain text when you open its settings. For streamers and content creators that means one click can put a server IP on screen or have the narrator read it out. This mod keeps the address masked until you reveal it yourself.
+Minecraft shows a server's address in plain text when you open its settings, and Direct Connect shows the last address you typed. For streamers and content creators that means one click can put a server IP on screen or have the narrator read it out. This mod keeps the address masked until you reveal it yourself.
 
 ## Features
 
-- **Masked by default.** The address field shows one `*` per character every time the Edit Server screen opens.
+- **Masked by default.** The address field shows one `*` per character every time the Edit Server or Direct Connect screen opens.
 - **Eye toggle.** The button next to the field shows and hides the real address. Text, cursor and selection are kept when you toggle.
 - **Editing while hidden.** Typing, pasting, selecting and scrolling all work on the asterisks, and the cursor maps 1:1 to the real characters.
 - **Narrator-safe.** While the address is masked, the narrator says "address hidden" instead of reading it.
 - **Display only.** The saved address and the address you connect to are exactly what you typed.
 - **No telemetry, no network calls.** The mod doesn't log anything.
 
-The Add Server screen is the same vanilla screen, so it is masked as well.
+The Add Server screen is the same vanilla screen as Edit Server, so it is masked as well.
 
 <!--
 ## Screenshots
@@ -45,7 +45,6 @@ The Add Server screen is the same vanilla screen, so it is masked as well.
 ## Known limitations
 
 - Minecraft itself writes the server address to `latest.log` and the launcher console when connecting or when a server ping fails. Keep those out of frame.
-- The Direct Connection screen is not covered.
 
 ## Building from source
 
@@ -55,7 +54,7 @@ Requires JDK 25.
 ./gradlew build
 ```
 
-The mod jar is `build/libs/server-address-privacy-1.0.0+mc26.2-26.3.jar`. The `-sources.jar` next to it contains only the source code.
+The mod jar is `build/libs/server-address-privacy-1.1.0+mc26.2-26.3.jar`. The `-sources.jar` next to it contains only the source code.
 
 ## License
 

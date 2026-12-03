@@ -3,7 +3,7 @@
 	"id": "server-address-privacy",
 	"version": "${version}",
 	"name": "Server Address Privacy",
-	"description": "Hides the server address in the Edit Server screen behind an eye toggle so it never ends up on stream.",
+	"description": "Hides the server address in the Edit Server and Direct Connect screens behind an eye toggle so it never ends up on stream.",
 	"authors": [
 		"ignatoff.dev"
 	],

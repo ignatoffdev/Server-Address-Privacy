@@ -3,6 +3,7 @@ package dev.ignatoff.serveraddressprivacy.mixin;
 import dev.ignatoff.serveraddressprivacy.AddressVisibilityToggle;
 import dev.ignatoff.serveraddressprivacy.MaskableEditBox;
 import net.minecraft.client.gui.components.EditBox;
+import net.minecraft.client.gui.screens.DirectJoinServerScreen;
 import net.minecraft.client.gui.screens.ManageServerScreen;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
@@ -12,12 +13,13 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-@Mixin(ManageServerScreen.class)
-abstract class ManageServerScreenMixin extends Screen {
+// Both screens keep the address in a private EditBox ipEdit that is rebuilt in init(), so one mixin covers them.
+@Mixin({ManageServerScreen.class, DirectJoinServerScreen.class})
+abstract class ServerAddressScreenMixin extends Screen {
 	@Shadow
 	private EditBox ipEdit;
 
-	private ManageServerScreenMixin(Component title) {
+	private ServerAddressScreenMixin(Component title) {
 		super(title);
 	}
 

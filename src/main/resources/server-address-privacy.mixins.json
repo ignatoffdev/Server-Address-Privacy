@@ -4,7 +4,7 @@
 	"compatibilityLevel": "JAVA_25",
 	"client": [
 		"EditBoxMixin",
-		"ManageServerScreenMixin"
+		"ServerAddressScreenMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

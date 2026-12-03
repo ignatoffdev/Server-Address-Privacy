@@ -1,3 +1,7 @@
+## 1.1.0
+
+- Address is now also hidden in the Direct Connect screen.
+
 ## 1.0.0
 
 First release.
