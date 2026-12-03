@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "hideip",
+	"version": "${version}",
+	"name": "Server Address Privacy",
+	"description": "Hides the server address in the Edit Server screen behind an eye toggle so it never ends up on stream.",
+	"authors": [
+		"ignatoff.dev"
+	],
+	"contact": {
+		"homepage": "https://github.com/ignatoffdev/Server-Address-Privacy",
+		"sources": "https://github.com/ignatoffdev/Server-Address-Privacy",
+		"issues": "https://github.com/ignatoffdev/Server-Address-Privacy/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/hideip/icon.png",
+	"environment": "client",
+	"mixins": [
+		"hideip.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": ">=26.2 <26.4",
+		"java": ">=25",
+		"fabric-api": ">=0.161.0"
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "hideip.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"EditBoxMixin",
+		"ManageServerScreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
