@@ -9,4 +9,4 @@ pluginManagement {
 	}
 }
 
-rootProject.name = 'hideip'
+rootProject.name = 'server-address-privacy'

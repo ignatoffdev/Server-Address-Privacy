@@ -13,7 +13,7 @@
 ## 2. Настройки проекта
 
 - **Description**: вставить целиком `modrinth/description.md`.
-- **Icon**: `src/main/resources/assets/hideip/icon.png` (128×128).
+- **Icon**: `src/main/resources/assets/server-address-privacy/icon.png` (128×128).
 - **Categories**: `Utility` (основная), `Social` (дополнительная). Обе категории реально есть в списке Modrinth, проверено через официальный API.
 - **Environments**: Client side: **Required**, Server side: **Unsupported**. В новом интерфейсе это вариант «Client-side only».
 - **License**: `MIT`.
@@ -27,7 +27,7 @@
 
 | Поле | Что вписать |
 |---|---|
-| File | `build/libs/hideip-1.0.0+mc26.2-26.3.jar` (основной jar, **не** `-sources.jar`) |
+| File | `build/libs/server-address-privacy-1.0.0+mc26.2-26.3.jar` (основной jar, **не** `-sources.jar`) |
 | Version number | `1.0.0` |
 | Version title | `1.0.0` |
 | Release channel | Release |

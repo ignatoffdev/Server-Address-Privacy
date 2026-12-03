@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 1,
-	"id": "hideip",
+	"id": "server-address-privacy",
 	"version": "${version}",
 	"name": "Server Address Privacy",
 	"description": "Hides the server address in the Edit Server screen behind an eye toggle so it never ends up on stream.",
@@ -13,10 +13,10 @@
 		"issues": "https://github.com/ignatoffdev/Server-Address-Privacy/issues"
 	},
 	"license": "MIT",
-	"icon": "assets/hideip/icon.png",
+	"icon": "assets/server-address-privacy/icon.png",
 	"environment": "client",
 	"mixins": [
-		"hideip.mixins.json"
+		"server-address-privacy.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",

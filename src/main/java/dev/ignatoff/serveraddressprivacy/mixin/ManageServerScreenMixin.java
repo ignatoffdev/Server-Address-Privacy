@@ -1,7 +1,7 @@
-package hideip.mixin;
+package dev.ignatoff.serveraddressprivacy.mixin;
 
-import hideip.AddressVisibilityToggle;
-import hideip.MaskableEditBox;
+import dev.ignatoff.serveraddressprivacy.AddressVisibilityToggle;
+import dev.ignatoff.serveraddressprivacy.MaskableEditBox;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.ManageServerScreen;
 import net.minecraft.client.gui.screens.Screen;
@@ -26,11 +26,11 @@ abstract class ManageServerScreenMixin extends Screen {
 	@Inject(method = "init", at = @At("TAIL"))
 	private void addAddressToggle(CallbackInfo ci) {
 		MaskableEditBox address = (MaskableEditBox) this.ipEdit;
-		address.hideip$setMasked(true);
+		address.serveraddressprivacy$setMasked(true);
 		this.addRenderableWidget(new AddressVisibilityToggle(
 			this.ipEdit.getRight() + 4,
 			this.ipEdit.getY(),
-			revealed -> address.hideip$setMasked(!revealed)
+			revealed -> address.serveraddressprivacy$setMasked(!revealed)
 		));
 	}
 }

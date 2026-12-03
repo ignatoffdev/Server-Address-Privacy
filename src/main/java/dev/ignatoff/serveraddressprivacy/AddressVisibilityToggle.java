@@ -1,4 +1,4 @@
-package hideip;
+package dev.ignatoff.serveraddressprivacy;
 
 import it.unimi.dsi.fastutil.booleans.BooleanConsumer;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
@@ -11,10 +11,10 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 
 public class AddressVisibilityToggle extends AbstractButton {
-	private static final Identifier EYE_OPEN = Identifier.fromNamespaceAndPath("hideip", "icon/eye_open");
-	private static final Identifier EYE_CLOSED = Identifier.fromNamespaceAndPath("hideip", "icon/eye_closed");
-	private static final Component SHOW = Component.translatable("hideip.address.show");
-	private static final Component HIDE = Component.translatable("hideip.address.hide");
+	private static final Identifier EYE_OPEN = Identifier.fromNamespaceAndPath("server-address-privacy", "icon/eye_open");
+	private static final Identifier EYE_CLOSED = Identifier.fromNamespaceAndPath("server-address-privacy", "icon/eye_closed");
+	private static final Component SHOW = Component.translatable("server-address-privacy.address.show");
+	private static final Component HIDE = Component.translatable("server-address-privacy.address.hide");
 	private static final int SIZE = 20;
 	private static final int ICON_SIZE = 16;
 

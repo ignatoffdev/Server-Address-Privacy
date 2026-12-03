@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="src/main/resources/assets/hideip/icon.png" width="128" height="128" alt="Логотип Server Address Privacy">
+  <img src="src/main/resources/assets/server-address-privacy/icon.png" width="128" height="128" alt="Логотип Server Address Privacy">
 </p>
 
 <h1 align="center">Server Address Privacy</h1>
@@ -55,7 +55,7 @@
 ./gradlew build
 ```
 
-Jar мода: `build/libs/hideip-1.0.0+mc26.2-26.3.jar`. Рядом лежит `-sources.jar`, в нём только исходный код.
+Jar мода: `build/libs/server-address-privacy-1.0.0+mc26.2-26.3.jar`. Рядом лежит `-sources.jar`, в нём только исходный код.
 
 ## Лицензия
 

@@ -1,6 +1,6 @@
-package hideip.mixin;
+package dev.ignatoff.serveraddressprivacy.mixin;
 
-import hideip.MaskableEditBox;
+import dev.ignatoff.serveraddressprivacy.MaskableEditBox;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.network.chat.Component;
 import org.spongepowered.asm.mixin.Mixin;
@@ -21,7 +21,7 @@ abstract class EditBoxMixin implements MaskableEditBox {
 	protected abstract void scrollTo(int pos);
 
 	@Override
-	public void hideip$setMasked(boolean masked) {
+	public void serveraddressprivacy$setMasked(boolean masked) {
 		this.masked = masked;
 		// displayPos was last computed against the other string's glyph widths
 		this.scrollTo(this.cursorPos);
@@ -59,7 +59,7 @@ abstract class EditBoxMixin implements MaskableEditBox {
 	)
 	private Object[] maskNarratedValue(Object[] args) {
 		if (this.masked) {
-			args[1] = Component.translatable("hideip.narration.address_hidden");
+			args[1] = Component.translatable("server-address-privacy.narration.address_hidden");
 		}
 		return args;
 	}
