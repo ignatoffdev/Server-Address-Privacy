@@ -39,7 +39,7 @@ The Add Server screen is the same vanilla screen, so it is masked as well.
 
 ## Installation
 
-1. Download the jar from [Modrinth](<MODRINTH_LINK>) or from [GitHub Releases](https://github.com/ignatoffdev/Server-Address-Privacy/releases).
+1. Download the jar from [Modrinth](https://modrinth.com/mod/serveraddressprivacy) or from [GitHub Releases](https://github.com/ignatoffdev/Server-Address-Privacy/releases).
 2. Put it into your `mods` folder together with Fabric API.
 
 ## Known limitations

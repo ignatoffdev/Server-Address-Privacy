@@ -39,7 +39,7 @@
 
 ## Установка
 
-1. Скачайте jar с [Modrinth](<MODRINTH_LINK>) или из [GitHub Releases](https://github.com/ignatoffdev/Server-Address-Privacy/releases).
+1. Скачайте jar с [Modrinth](https://modrinth.com/mod/serveraddressprivacy) или из [GitHub Releases](https://github.com/ignatoffdev/Server-Address-Privacy/releases).
 2. Положите его в папку `mods` вместе с Fabric API.
 
 ## Ограничения
